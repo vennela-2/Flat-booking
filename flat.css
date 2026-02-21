@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Bree Serif:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap");
+
+.bg {
+    background-image: url("https://assets.ccbp.in/frontend/static-website/flats-list-bg.png");
+    height: 100vh;
+    background-size: cover;
+}
+
+.crd {
+    background-color: white;
+    height: 25vh;
+    width: 100vw;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.head {
+    color: #f19116;
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+    margin-top: 20px;
+    font-family: "bree-serif";
+}
+
+.para {
+    color: #7b8794;
+    font-size: 15px;
+    text-align: center;
+    font-family: "bree-serif";
+}
+
+.bt {
+    background-color: #f19116;
+    border-width: 0px;
+    color: white;
+    text-align: center;
+    border-radius: 5px;
+
+}
+
+.head1 {
+    color: #0f0e46;
+    font-size: 20px;
+    padding: 10px;
+    font-family: "bree-serif";
+}
+
+.bg2 {
+    background-color: #222222;
+    height: 120vh;
+    width: 100vw;
+}
+
+.bg4 {
+    background-color: #222222;
+    height: 80vh;
+    width: 100vw;
+}
+
+.head2 {
+    color: #f19116;
+    font-size: 25px;
+    font-family: "bree-serif";
+    padding: 18px;
+}
+
+.bg3 {
+    background-color: white;
+    height: 30vh;
+    width: 90vw;
+    margin: 8px;
+    border-radius: 10px;
+}
+
+.image {
+    height: 30vh;
+    width: 20vw;
+}
+
+.head3 {
+    font-size: 25px;
+    color: #0f0e46;
+    padding: 2px;
+}
+
+.para2 {
+    color: #6c6b70;
+    font-size: 13.7px;
+    padding: 1px;
+}
+
+.bt2 {
+    background-color: #f19116;
+    width: 20vw;
+    color: white;
+    height: 7vh;
+    margin: 10px;
+    text-align: center;
+
+}
+
+.image3 {
+    height: 50vh;
+    width: 100vw;
+}
+
+.image4 {
+    height: 5vh;
+
+}
+
+.para3 {
+    color: white;
+    font-size: 17px;
+    font-family: "bree-serif";
+    padding: 5px;
+}
